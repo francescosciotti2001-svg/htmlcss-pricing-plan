@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.top h1 {
+    font-size: 64px;
+    margin: 0;
+}
+
+.top p {
+    margin: 0;
+    color: gray;
+    font-size: 18px;
+
+}
+
+.billing {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 10px;
+    color: gray;
+    font-size: 18px;
+
+
+}
+
+.switch {
+    display: flex;
+    align-items: center;
+    width: 40px;
+    height: 24px;
+    padding: 2px;
+    border: 2px solid gray;
+    border-radius: 999px;
+}
+
+.knob {
+    width: 16px;
+    height: 16px;
+    border: 2px solid gray;
+    border-radius: 50%;
+    background: white;
+}
+
+.switch.on {
+    justify-content: flex-end;
+    background: black;
+    border-color: black;
+}
+
+.switch.on .knob {
+    border-color: white;
+}
+
+/* CARD */
+.plans {
+    margin-top: 60px;
+}
+
+.card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card.pro {
+    background: #6500ff;
+    color: white;
+}
